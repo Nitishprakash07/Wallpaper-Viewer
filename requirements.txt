@@ -1,0 +1,9 @@
+# Tkinter comes with Python, no need to install
+
+# Run the common in terminal to install pillow (PIL)
+pip install pillow
+
+
+# then import it using:
+from PIL import Image
+print(Image.__version__)
